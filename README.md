@@ -124,7 +124,8 @@ is ignored, which is safe: those techs are left out of the email and the monitor
 keeps whatever score it already holds. If a whole column reads as blank in the
 app, check the header wording first.
 
-`techs.json` role vocabulary: `rs`, `battery_tech`, `battery_installer`.
+`techs.json` role vocabulary: `rs`, `jss`, `trainee` (a human may give them calls,
+AutoNav never does), `battery_tech`, `battery_installer`.
 
 ## Architecture
 
